@@ -1,0 +1,16 @@
+{
+  "env_id": "CartPole-v1",
+  "algorithm": "PPO",
+  "library_versions": {
+    "gymnasium": "1.4.0",
+    "stable_baselines3": "2.9.2"
+  },
+  "total_timesteps": 100000,
+  "training_seconds": 43.6,
+  "n_eval_episodes": 50,
+  "random_policy_mean_reward": 21.4,
+  "random_policy_std_reward": 10.33,
+  "trained_policy_mean_reward": 500.0,
+  "trained_policy_std_reward": 0.0,
+  "max_possible_reward": 500.0
+}
